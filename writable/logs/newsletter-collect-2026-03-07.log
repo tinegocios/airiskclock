@@ -1,0 +1,89 @@
+
+CodeIgniter v4.7.0 Command Line Tool - Server Time: 2026-03-07 23:45:28 UTC+00:00
+
+🟡 Iniciando recolección diaria de señales...
+✅ Recolección diaria completada. Fuente: 4 | Señales: 30
+   Guardadas: 0 | Actualizadas: 30
+Resumen preliminar: 
+{
+  "index_score": {
+    "overall": 53
+  },
+  "sector_scores": [
+    {
+      "sector": "capacidad_de_modelos",
+      "score": 43
+    },
+    {
+      "sector": "infraestructura_critica",
+      "score": 53
+    },
+    {
+      "sector": "militarizacion",
+      "score": 53
+    },
+    {
+      "sector": "incidentes",
+      "score": 53
+    },
+    {
+      "sector": "gobernanza",
+      "score": 43
+    }
+  ],
+  "entries": [
+    {
+      "titulo": "Aumentar vigilancia en infraestructura crítica",
+      "sector": "infraestructura_critica",
+      "severidad": 1,
+      "descripcion": "La infraestructura crítica en la región está bajo amenaza debido a ataques recientes.",
+      "evidencia": [
+        "Israeli airstrikes on Beirut's southern suburbs",
+        "Dozens killed in Lebanon after Israeli operations",
+        "US-Israel war on Iran raises concerns"
+      ],
+      "recomendacion": "Implementar medidas de seguridad adicionales en instalaciones críticas."
+    },
+    {
+      "titulo": "Preparar respuesta militar ante amenazas",
+      "sector": "militarizacion",
+      "severidad": 1,
+      "descripcion": "El despliegue de fuerzas militares en la región aumenta el riesgo de escalada.",
+      "evidencia": [
+        "UK preparing aircraft carrier for possible deployment",
+        "US lands bomber at UK air base",
+        "Trump warns of imminent action against Cuba"
+      ],
+      "recomendacion": "Desarrollar un protocolo de respuesta rápida ante escaladas militares."
+    },
+    {
+      "titulo": "Monitorear el uso de drones en conflictos",
+      "sector": "incidentes",
+      "severidad": 1,
+      "descripcion": "El uso de drones en conflictos está aumentando, lo que plantea riesgos significativos.",
+      "evidencia": [
+        "Armed robots take to the battlefield in Ukraine",
+        "Drone strikes raises doubts over Gulf as AI superpower",
+        "Could Iran attack on U.S. soil?"
+      ],
+      "recomendacion": "Establecer regulaciones sobre el uso de drones en conflictos."
+    },
+    {
+      "titulo": "Fortalecer la gobernanza en tecnología militar",
+      "sector": "gobernanza",
+      "severidad": 1,
+      "descripcion": "La falta de regulación en el uso de tecnología militar puede llevar a abusos.",
+      "evidencia": [
+        "US-Israel war on Iran raises governance concerns",
+        "Doubts shadow attacks on Iran",
+        "Hegseth says anyone helping Iran's war efforts will be confronted"
+      ],
+      "recomendacion": "Crear un marco regulatorio para el uso de tecnología militar."
+    }
+  ],
+  "resumen_general": "La situación actual en el Medio Oriente presenta un riesgo significativo debido a la militarización y los incidentes recientes, lo que afecta la infraestructura crítica y la gobernanza en tecnología militar.",
+  "recomendaciones_publico": "Mantenerse informado sobre la situación y seguir las recomendaciones de seguridad de las autoridades.",
+  "recomendaciones_gobierno": "Implementar políticas de seguridad robustas y fomentar la cooperación internacional para mitigar riesgos.",
+  "recomendaciones_empresas": "Evaluar la seguridad de las operaciones en regiones de riesgo y desarrollar planes de contingencia.",
+  "recomendaciones_desarrolladores": "Asegurar que las tecnologías desarrolladas cumplan con estándares éticos y de seguridad en contextos militares."
+}

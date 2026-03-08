@@ -1,0 +1,8 @@
+.env
+writable/
+vendor/
+node_modules/
+public/assets/video.mp4
+.nova/
+.vscode/
+.idea/

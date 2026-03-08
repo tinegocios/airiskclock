@@ -1,0 +1,556 @@
+DEBUG - 2026-03-06 17:31:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-03-06 17:31:37 --> CSRF token verified.
+DEBUG - 2026-03-06 17:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-03-06 17:31:40 --> CSRF token verified.
+DEBUG - 2026-03-06 17:31:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:31:46 --> Unknown column 'actual_start_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = :tender_id:
+ORDER BY `sort_order` ASC, `id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Tenders.php(2224): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH/Controllers/Tenders.php(292): App\Controllers\Tenders->loadTenderStages(6, [...])
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('6')
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 17:31:46 --> Failed loading tender stages: Unknown column 'actual_start_at' in 'field list'
+DEBUG - 2026-03-06 17:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:31:46 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ASC, 2147483647) ASC, `tender_questions`.`id` ASC' at line 6
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Questions.php(37): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:31:46 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ASC, 2147483647) ASC, `tender_questions`.`id` ASC' at line 6
+[Method: GET, Route: admin/questions/json]
+in SYSTEMPATH/Database/BaseConnection.php on line 724.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 2 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH/Controllers/Questions.php(37): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:31:46 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ASC, 2147483647) ASC, `tender_questions`.`id` ASC' at line 6
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 310.
+ 1 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 2 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 4 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH/Controllers/Questions.php(37): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 8 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+ 9 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:31:46 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ASC, 2147483647) ASC, `tender_questions`.`id` ASC' at line 6
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number ASC, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Questions.php(37): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-03-06 17:31:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:31:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:32:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:32:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:32:42 --> Unknown column 'actual_start_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = :tender_id:
+ORDER BY `sort_order` ASC, `id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Tenders.php(2224): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH/Controllers/Tenders.php(292): App\Controllers\Tenders->loadTenderStages(6, [...])
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('6')
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 17:32:42 --> Failed loading tender stages: Unknown column 'actual_start_at' in 'field list'
+DEBUG - 2026-03-06 17:32:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:32:42 --> Unknown column 'tender_questions.question_number' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:32:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tender_questions.question_number' in 'field list'
+[Method: GET, Route: admin/questions/json]
+in SYSTEMPATH/Database/BaseConnection.php on line 724.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 2 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:32:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tender_questions.question_number' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 310.
+ 1 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 2 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 4 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 8 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+ 9 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:32:42 --> [Caused by] mysqli_sql_exception: Unknown column 'tender_questions.question_number' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-03-06 17:32:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:32:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:33:11 --> Unknown column 'actual_start_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = :tender_id:
+ORDER BY `sort_order` ASC, `id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Tenders.php(2224): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH/Controllers/Tenders.php(292): App\Controllers\Tenders->loadTenderStages(6, [...])
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('6')
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 17:33:11 --> Failed loading tender stages: Unknown column 'actual_start_at' in 'field list'
+DEBUG - 2026-03-06 17:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:33:11 --> Unknown column 'tender_questions.question_number' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:33:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tender_questions.question_number' in 'field list'
+[Method: GET, Route: admin/questions/json]
+in SYSTEMPATH/Database/BaseConnection.php on line 724.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 2 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:33:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tender_questions.question_number' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 310.
+ 1 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 2 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 4 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 8 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+ 9 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 17:33:11 --> [Caused by] mysqli_sql_exception: Unknown column 'tender_questions.question_number' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = 6
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tender_questions`.`id`, `tender_questions`.`tender_id`, `tender_questions`.`question_number`, `tender_questions`.`question_text`, `tender_questions`.`status`, `tender_questions`.`admin_answer`, `tender_questions`.`answered_by_user_id`, `tender_questions`.`answered_at`, `tender_questions`.`published_at`, `tenders`.`title` as `tender_title`, `tenders`.`code` as `tender_code`, `clients`.`name` as `client_name`
+FROM `tender_questions`
+LEFT JOIN `tenders` ON `tenders`.`id` = `tender_questions`.`tender_id`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tender_questions`.`tender_id` = :tender_questions.tender_id:
+ORDER BY IFNULL(tender_questions.question_number, 2147483647) ASC, `tender_questions`.`id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Questions.php(38): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Questions->json()
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Questions))
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-03-06 17:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:33:21 --> Unknown column 'actual_start_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = :tender_id:
+ORDER BY `sort_order` ASC, `id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Tenders.php(2224): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH/Controllers/Tenders.php(292): App\Controllers\Tenders->loadTenderStages(6, [...])
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('6')
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 17:33:21 --> Failed loading tender stages: Unknown column 'actual_start_at' in 'field list'
+DEBUG - 2026-03-06 17:33:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-06 17:33:42 --> Unknown column 'actual_start_at' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = 6
+ORDER BY `sort_order` ASC, `id` ASC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `code`, `title`, `start_date`, `end_date`, `actual_start_at`, `actual_end_at`, `close_reason`, `support_document_path`, `support_document_name`, `support_uploaded_at`, `support_uploaded_by_user_id`, `support_document_mime`, `support_document_size`, `sort_order`, `is_enabled`, `is_required`
+FROM `tender_stages`
+WHERE `tender_id` = :tender_id:
+ORDER BY `sort_order` ASC, `id` ASC', [...], false)
+ 5 SYSTEMPATH/Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH/Controllers/Tenders.php(2224): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH/Controllers/Tenders.php(292): App\Controllers\Tenders->loadTenderStages(6, [...])
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('6')
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 17:33:42 --> Failed loading tender stages: Unknown column 'actual_start_at' in 'field list'
+DEBUG - 2026-03-06 17:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:33:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:34:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:34:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:36:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:36:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:36:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:36:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:36:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-03-06 17:37:06 --> CSRF token verified.
+DEBUG - 2026-03-06 17:37:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:37:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:37:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:37:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:37:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:37:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-06 17:39:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

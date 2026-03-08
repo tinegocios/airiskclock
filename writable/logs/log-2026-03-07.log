@@ -1,0 +1,467 @@
+ERROR - 2026-03-07 23:09:03 --> Error connecting to the database: mysqli_sql_exception: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'devracing', Object(SensitiveParameterValue), 'devracing', 3306, '', 0)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#13 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#8 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#12 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-03-07 23:09:03 --> ErrorException: require(/opt/lampp/htdocs/devracing/code/app/Views/errors/cli/error_exception.php): Failed to open stream: No such file or directory
+[Method: CLI, Route: migrate]
+in SYSTEMPATH/CLI/BaseCommand.php on line 133.
+ 1 SYSTEMPATH/CLI/BaseCommand.php(133): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(/opt/lampp/htdocs/devracing/code/app/Views/errors/cli/error_exception.php): Failed to open stream: No such file or directory', '/opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/BaseCommand.php', 133)
+ 2 SYSTEMPATH/CLI/BaseCommand.php(133): require()
+ 3 SYSTEMPATH/Commands/Database/Migrate.php(104): CodeIgniter\CLI\BaseCommand->showError(Object(CodeIgniter\Database\Exceptions\DatabaseException))
+ 4 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run([])
+ 5 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+ 6 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+ 7 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 8 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-03-07 23:09:16 --> Error connecting to the database: mysqli_sql_exception: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'devracing', Object(SensitiveParameterValue), 'devracing', 3306, '', 0)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#13 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#8 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#12 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-03-07 23:09:25 --> Error connecting to the database: mysqli_sql_exception: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'devracing', Object(SensitiveParameterValue), 'devracing', 3306, '', 0)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#13 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#8 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#12 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-03-07 23:09:38 --> Error connecting to the database: mysqli_sql_exception: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'devracing', Object(SensitiveParameterValue), 'devracing', 3306, '', 0)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/ShowTableInfo.php(121): CodeIgniter\Database\BaseConnection->listTables()
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\ShowTableInfo->run(Array)
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:table', Array)
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#8 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#9 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Operation not permitted in /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Commands/Database/ShowTableInfo.php(121): CodeIgniter\Database\BaseConnection->listTables()
+#4 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\ShowTableInfo->run(Array)
+#5 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:table', Array)
+#6 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#7 /opt/lampp/htdocs/devracing/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#8 /opt/lampp/htdocs/devracing/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#9 {main}
+CRITICAL - 2026-03-07 23:09:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Operation not permitted
+[Method: CLI, Route: db:table/migrations]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FROM `devracing`')
+ 3 SYSTEMPATH/Commands/Database/ShowTableInfo.php(121): CodeIgniter\Database\BaseConnection->listTables()
+ 4 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\ShowTableInfo->run([...])
+ 5 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:table', [...])
+ 6 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+ 7 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 8 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:18:54 --> Error: Class "Config\Filters" not found
+[Method: CLI, Route: routes]
+in APPPATH/Config/Filters.php on line 5.
+ 1 VENDORPATH/composer/ClassLoader.php(576): include()
+ 2 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/devracing/code/vendor/composer/../../app/Config/Filters.php')
+ 3 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 4 SYSTEMPATH/Config/Factories.php(298): class_exists('Config\\Filters')
+ 5 SYSTEMPATH/Config/Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 6 SYSTEMPATH/Config/Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 7 SYSTEMPATH/Config/Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH/Common.php(208): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 9 SYSTEMPATH/Commands/Utilities/Routes/FilterCollector.php(172): config('Config\\Filters')
+10 SYSTEMPATH/Commands/Utilities/Routes/FilterCollector.php(74): CodeIgniter\Commands\Utilities\Routes\FilterCollector->createFilters(Object(CodeIgniter\HTTP\IncomingRequest))
+11 SYSTEMPATH/Commands/Utilities/Routes.php(110): CodeIgniter\Commands\Utilities\Routes\FilterCollector->get('GET', '/')
+12 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Utilities\Routes->run([])
+13 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('routes', [])
+14 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+15 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+16 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:20:39 --> Error: Class "Config\Filters" not found
+[Method: GET, Route: /]
+in APPPATH/Config/Filters.php on line 5.
+ 1 VENDORPATH/composer/ClassLoader.php(576): include()
+ 2 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/devracing/code/vendor/composer/../../app/Config/Filters.php')
+ 3 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 4 SYSTEMPATH/Config/Factories.php(298): class_exists('Config\\Filters')
+ 5 SYSTEMPATH/Config/Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 6 SYSTEMPATH/Config/Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 7 SYSTEMPATH/Config/Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH/Common.php(208): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 9 SYSTEMPATH/Config/Services.php(295): config('Config\\Filters')
+10 SYSTEMPATH/Config/BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+11 SYSTEMPATH/Config/BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+12 SYSTEMPATH/Config/Services.php(292): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+13 SYSTEMPATH/Config/BaseService.php(334): CodeIgniter\Config\Services::filters()
+14 SYSTEMPATH/CodeIgniter.php(331): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+15 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:20:40 --> Error: Class "Config\Filters" not found
+[Method: GET, Route: /]
+in APPPATH/Config/Filters.php on line 5.
+ 1 VENDORPATH/composer/ClassLoader.php(576): include()
+ 2 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/devracing/code/vendor/composer/../../app/Config/Filters.php')
+ 3 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 4 SYSTEMPATH/Config/Factories.php(298): class_exists('Config\\Filters')
+ 5 SYSTEMPATH/Config/Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 6 SYSTEMPATH/Config/Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 7 SYSTEMPATH/Config/Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH/Common.php(208): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 9 SYSTEMPATH/Config/Services.php(295): config('Config\\Filters')
+10 SYSTEMPATH/Config/BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+11 SYSTEMPATH/Config/BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+12 SYSTEMPATH/Config/Services.php(292): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+13 SYSTEMPATH/Config/BaseService.php(334): CodeIgniter\Config\Services::filters()
+14 SYSTEMPATH/CodeIgniter.php(331): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+15 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:21:00 --> Error: Class "Config\Filters" not found
+[Method: GET, Route: /]
+in APPPATH/Config/Filters.php on line 5.
+ 1 VENDORPATH/composer/ClassLoader.php(576): include()
+ 2 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/devracing/code/vendor/composer/../../app/Config/Filters.php')
+ 3 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Filters')
+ 4 SYSTEMPATH/Config/Factories.php(298): class_exists('Config\\Filters')
+ 5 SYSTEMPATH/Config/Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Filters')
+ 6 SYSTEMPATH/Config/Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Filters', [])
+ 7 SYSTEMPATH/Config/Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH/Common.php(208): CodeIgniter\Config\Factories::get('config', 'Config\\Filters')
+ 9 SYSTEMPATH/Config/Services.php(295): config('Config\\Filters')
+10 SYSTEMPATH/Config/BaseService.php(325): CodeIgniter\Config\Services::filters(null, false)
+11 SYSTEMPATH/Config/BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('filters', [...])
+12 SYSTEMPATH/Config/Services.php(292): CodeIgniter\Config\BaseService::getSharedInstance('filters', null)
+13 SYSTEMPATH/Config/BaseService.php(334): CodeIgniter\Config\Services::filters()
+14 SYSTEMPATH/CodeIgniter.php(331): CodeIgniter\Config\BaseService::__callStatic('filters', [])
+15 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:21:15 --> ErrorException: Type of App\Controllers\BaseController::$helpers must not be defined (as in class CodeIgniter\Controller)
+[Method: GET, Route: /]
+in APPPATH/Controllers/BaseController.php on line 7.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-07 23:21:28 --> ErrorException: Type of App\Controllers\BaseController::$helpers must not be defined (as in class CodeIgniter\Controller)
+[Method: GET, Route: /]
+in APPPATH/Controllers/BaseController.php on line 7.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-07 23:21:30 --> ErrorException: Type of App\Controllers\BaseController::$helpers must not be defined (as in class CodeIgniter\Controller)
+[Method: GET, Route: /]
+in APPPATH/Controllers/BaseController.php on line 7.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-07 23:21:31 --> ErrorException: Cannot use string as default value for property Config\Security::$samesite of type bool
+[Method: GET, Route: /]
+in APPPATH/Config/Security.php on line 14.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-07 23:21:44 --> ErrorException: Cannot use string as default value for property Config\Security::$samesite of type bool
+[Method: GET, Route: /]
+in APPPATH/Config/Security.php on line 14.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-07 23:21:45 --> ErrorException: Cannot use string as default value for property Config\Security::$samesite of type bool
+[Method: GET, Route: /]
+in APPPATH/Config/Security.php on line 14.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-07 23:21:48 --> ErrorException: Cannot use string as default value for property Config\Security::$samesite of type bool
+[Method: GET, Route: /]
+in APPPATH/Config/Security.php on line 14.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-07 23:21:51 --> Error: Class "Config\BaseConfig" not found
+[Method: GET, Route: /]
+in APPPATH/Config/Security.php on line 5.
+ 1 VENDORPATH/composer/ClassLoader.php(576): include()
+ 2 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/devracing/code/vendor/composer/../../app/Config/Security.php')
+ 3 [internal function]: Composer\Autoload\ClassLoader->loadClass('Config\\Security')
+ 4 SYSTEMPATH/Config/Factories.php(298): class_exists('Config\\Security')
+ 5 SYSTEMPATH/Config/Factories.php(217): CodeIgniter\Config\Factories::locateClass([...], 'Config\\Security')
+ 6 SYSTEMPATH/Config/Factories.php(160): CodeIgniter\Config\Factories::getDefinedInstance([...], 'Config\\Security', [])
+ 7 SYSTEMPATH/Config/Factories.php(189): CodeIgniter\Config\Factories::__callStatic('config', [])
+ 8 SYSTEMPATH/Common.php(208): CodeIgniter\Config\Factories::get('config', 'Config\\Security')
+ 9 SYSTEMPATH/Config/Services.php(655): config('Config\\Security')
+10 SYSTEMPATH/Config/BaseService.php(325): CodeIgniter\Config\Services::security(null, false)
+11 SYSTEMPATH/Config/BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('security', [...])
+12 SYSTEMPATH/Config/Services.php(652): CodeIgniter\Config\BaseService::getSharedInstance('security', null)
+13 SYSTEMPATH/Config/BaseService.php(334): CodeIgniter\Config\Services::security()
+14 SYSTEMPATH/Config/BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('security', [])
+15 SYSTEMPATH/Common.php(1078): CodeIgniter\Config\BaseService::get('security')
+16 SYSTEMPATH/Common.php(290): service('security')
+17 APPPATH/Views/layout/main.php(8): csrf_hash()
+18 SYSTEMPATH/View/View.php(238): include('/opt/lampp/htdocs/devracing/code/app/Views/layout/main.php')
+19 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+20 SYSTEMPATH/View/View.php(254): CodeIgniter\View\View->render('layout/main', [], true)
+21 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('newsletter/index', [], true)
+22 APPPATH/Controllers/Newsletter.php(59): view('newsletter/index', [...])
+23 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Newsletter->index()
+24 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Newsletter))
+25 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+26 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+27 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+28 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-03-07 23:22:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:22:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:23:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:25:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:25:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:26:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:26:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:26:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-07 23:37:00 --> ParseError: syntax error, unexpected token "\"
+[Method: CLI, Route: news:collect]
+in APPPATH/Services/NewsSignalCollectorService.php on line 93.
+ 1 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/devracing/code/vendor/composer/../../app/Services/NewsSignalCollectorService.php')
+ 2 APPPATH/Commands/NewsCollectDaily.php(21): Composer\Autoload\ClassLoader->loadClass('App\\Services\\NewsSignalCollectorService')
+ 3 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+ 4 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+ 5 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+ 6 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 7 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-03-07 23:37:07 --> Table 'devracing.news_signal_runs' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 9 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+10 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+11 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+12 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+13 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+14 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:37:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'devracing.news_signal_runs' doesn't exist
+[Method: CLI, Route: news:collect]
+in SYSTEMPATH/Database/BaseConnection.php on line 724.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 6 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+ 7 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+ 8 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+ 9 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+10 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+11 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:37:07 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'devracing.news_signal_runs' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 310.
+ 1 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 8 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+ 9 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+10 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+11 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+12 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+13 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:37:07 --> [Caused by] mysqli_sql_exception: Table 'devracing.news_signal_runs' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:07\', \'2026-03-07 23:37:07\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 9 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+10 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+11 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+12 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+13 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+14 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-03-07 23:37:12 --> Table 'devracing.news_signal_runs' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 9 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+10 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+11 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+12 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+13 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+14 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:37:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'devracing.news_signal_runs' doesn't exist
+[Method: CLI, Route: news:collect]
+in SYSTEMPATH/Database/BaseConnection.php on line 724.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 6 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+ 7 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+ 8 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+ 9 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+10 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+11 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:37:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'devracing.news_signal_runs' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 310.
+ 1 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 8 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+ 9 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+10 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+11 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+12 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+13 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-03-07 23:37:12 --> [Caused by] mysqli_sql_exception: Table 'devracing.news_signal_runs' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (\'daily\', \'2026-03-07\', \'2026-03-07\', \'running\', 0, 0, \'2026-03-07 23:37:12\', \'2026-03-07 23:37:12\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `news_signal_runs` (`run_type`, `period_start`, `period_end`, `status`, `sources_count`, `signals_count`, `created_at`, `updated_at`) VALUES (:run_type:, :period_start:, :period_end:, :status:, :sources_count:, :signals_count:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH/Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Models/NewsSignalRunModel.php(28): CodeIgniter\Model->insert([...])
+ 9 APPPATH/Commands/NewsCollectDaily.php(27): App\Models\NewsSignalRunModel->registerRunning('daily', '2026-03-07', '2026-03-07')
+10 SYSTEMPATH/CLI/Commands.php(74): App\Commands\NewsCollectDaily->run([])
+11 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('news:collect', [])
+12 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+13 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+14 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+DEBUG - 2026-03-07 23:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-07 23:38:16 --> ParseError: syntax error, unexpected token "??", expecting "->" or "?->" or "{" or "["
+[Method: CLI, Route: migrate]
+in APPPATH/Commands/NewsCompileWeekly.php on line 65.
+ 1 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/devracing/code/vendor/composer/../../app/Commands/NewsCompileWeekly.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Commands\\NewsCompileWeekly')
+ 3 SYSTEMPATH/Autoloader/FileLocator.php(306): class_exists('App\\Commands\\NewsCompileWeekly')
+ 4 SYSTEMPATH/CLI/Commands.php(117): CodeIgniter\Autoloader\FileLocator->findQualifiedNameFromPath('/opt/lampp/htdocs/devracing/code/app/Commands/NewsCompileWeekly.php')
+ 5 SYSTEMPATH/CLI/Commands.php(51): CodeIgniter\CLI\Commands->discoverCommands()
+ 6 SYSTEMPATH/Config/Services.php(178): CodeIgniter\CLI\Commands->__construct()
+ 7 SYSTEMPATH/Config/BaseService.php(325): CodeIgniter\Config\Services::commands(false)
+ 8 SYSTEMPATH/Config/BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic('commands', [...])
+ 9 SYSTEMPATH/Config/Services.php(175): CodeIgniter\Config\BaseService::getSharedInstance('commands')
+10 SYSTEMPATH/Config/BaseService.php(334): CodeIgniter\Config\Services::commands()
+11 SYSTEMPATH/Config/BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic('commands', [])
+12 SYSTEMPATH/Common.php(1078): CodeIgniter\Config\BaseService::get('commands')
+13 SYSTEMPATH/CLI/Console.php(47): service('commands')
+14 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+15 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+16 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+DEBUG - 2026-03-07 23:43:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:44:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:54:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:54:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:55:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:55:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:55:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:55:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:58:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-07 23:58:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-07 23:59:01 --> Fallo al intentar enviar por Zavu a ruizestebans@gmail.com. HTTP:403
+DEBUG - 2026-03-07 23:59:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

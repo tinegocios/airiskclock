@@ -1,0 +1,340 @@
+DEBUG - 2026-02-16 20:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-16 20:50:23 --> CSRF token verified.
+DEBUG - 2026-02-16 20:50:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:51:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:51:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:57:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:57:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 20:57:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:14:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:14:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:14:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:14:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:14:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:15:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:15:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:15:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:15:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 21:21:31 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: admin/tenders]
+in APPPATH/Controllers/Tenders.php on line 243.
+ 1 VENDORPATH/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/opt/lampp/htdocs/proyectos/licitaciones/code/vendor/composer/../../app/Controllers/Tenders.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Controllers\\Tenders')
+ 3 SYSTEMPATH/Router/Router.php(792): class_exists('\\App\\Controllers\\Tenders')
+ 4 SYSTEMPATH/Router/Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 5 SYSTEMPATH/CodeIgniter.php(829): CodeIgniter\Router\Router->handle('admin/tenders')
+ 6 SYSTEMPATH/CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 21:22:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:22:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:26:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:26:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:36:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:36:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:36:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:36:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:37:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:37:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-16 21:37:57 --> Table 'licitaciones.tender_stages' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = :tenders.id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH/Model.php(296): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH/Controllers/Tenders.php(804): CodeIgniter\BaseModel->first()
+ 8 APPPATH/Controllers/Tenders.php(114): App\Controllers\Tenders->buildTenderSummary(3)
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('3')
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 21:37:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'licitaciones.tender_stages' doesn't exist
+[Method: GET, Route: admin/tenders/detail-json/3]
+in SYSTEMPATH/Database/BaseConnection.php on line 724.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = :tenders.id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH/Model.php(296): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH/Controllers/Tenders.php(804): CodeIgniter\BaseModel->first()
+ 5 APPPATH/Controllers/Tenders.php(114): App\Controllers\Tenders->buildTenderSummary(3)
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('3')
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 21:37:57 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'licitaciones.tender_stages' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 310.
+ 1 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1')
+ 2 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = :tenders.id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH/Model.php(296): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH/Controllers/Tenders.php(804): CodeIgniter\BaseModel->first()
+ 7 APPPATH/Controllers/Tenders.php(114): App\Controllers\Tenders->buildTenderSummary(3)
+ 8 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('3')
+ 9 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+10 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 21:37:57 --> [Caused by] mysqli_sql_exception: Table 'licitaciones.tender_stages' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = 3
+ LIMIT 1')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tenders`.`id`, `tenders`.`code`, `tenders`.`title`, `tenders`.`status`, `tenders`.`start_date`, `tenders`.`end_date`, `clients`.`name` as `client_name`, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id) as invited_total, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "accepted") as invited_accepted, (SELECT COUNT(*) FROM tender_invitations ti WHERE ti.tender_id = tenders.id AND ti.status = "pending") as invited_pending, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id) as questions_total, (SELECT COUNT(*) FROM tender_questions tq WHERE tq.tender_id = tenders.id AND tq.status = "submitted") as questions_submitted, (SELECT COUNT(*) FROM tender_submissions ts WHERE ts.tender_id = tenders.id) as submissions_total, (SELECT COUNT(*) FROM technical_proposals tp WHERE tp.tender_id = tenders.id) as technical_proposals_total, (SELECT COUNT(*) FROM technical_reviews tr INNER JOIN tender_submissions ts ON ts.id = tr.submission_id WHERE ts.tender_id = tenders.id) as technical_reviews_total, (SELECT COUNT(*) FROM tender_negotiations tn WHERE tn.tender_id = tenders.id) as negotiations_total, (SELECT COUNT(*) FROM tender_awards ta WHERE ta.tender_id = tenders.id) as awards_total, (SELECT COUNT(*) FROM tender_stages ts2 WHERE ts2.tender_id = tenders.id AND ts2.is_enabled = 1) as stages_total
+FROM `tenders`
+LEFT JOIN `clients` ON `clients`.`id` = `tenders`.`client_id`
+WHERE `tenders`.`id` = :tenders.id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH/Model.php(296): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH/Controllers/Tenders.php(804): CodeIgniter\BaseModel->first()
+ 8 APPPATH/Controllers/Tenders.php(114): App\Controllers\Tenders->buildTenderSummary(3)
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->detailJson('3')
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 21:40:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:40:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:41:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:41:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:41:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:41:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:41:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:44:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-16 21:46:14 --> CSRF token verified.
+DEBUG - 2026-02-16 21:46:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-16 21:46:14 --> Table 'licitaciones.tender_stages' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('DELETE FROM `tender_stages`
+WHERE `tender_id` = 4', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `tender_stages`
+WHERE `tender_id` = 4')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `tender_stages`
+WHERE `tender_id` = 4')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `tender_stages`
+WHERE `tender_id` = :tender_id:', [...], false)
+ 5 SYSTEMPATH/Model.php(442): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH/BaseModel.php(1186): CodeIgniter\Model->doDelete(null, false)
+ 7 APPPATH/Controllers/Tenders.php(709): CodeIgniter\BaseModel->delete()
+ 8 APPPATH/Controllers/Tenders.php(278): App\Controllers\Tenders->replaceTenderStages(4, [...])
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->store()
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-02-16 21:46:14 --> Table 'licitaciones.tender_stages' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('INSERT INTO `tender_stages` (`code`, `created_at`, `end_date`, `is_enabled`, `is_required`, `metadata_json`, `sort_order`, `start_date`, `tender_id`, `title`, `updated_at`)
+VALUES (\'clarification\',\'2026-02-16 21:46:14\',\'2026-02-19\',1,0,NULL,10,\'2026-02-16\',4,\'Dudas y aclaraciones\',\'2026-02-16 21:46:14\'), (\'technical_submission\',\'2026-02-16 21:46:14\',NULL,1,1,NULL,20,\'2026-02-16\',4,\'Presentación de propuestas técnicas\',\'2026-02-16 21:46:14\'), (\'technical_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,30,NULL,4,\'Evaluación técnica\',\'2026-02-16 21:46:14\'), (\'economic_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,40,NULL,4,\'Evaluación económica\',\'2026-02-16 21:46:14\'), (\'negotiation\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,50,NULL,4,\'Negociación\',\'2026-02-16 21:46:14\'), (\'award\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,60,NULL,4,\'Adjudicación\',\'2026-02-16 21:46:14\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tender_stages` (`code`, `created_at`, `end_date`, `is_enabled`, `is_required`, `metadata_json`, `sort_order`, `start_date`, `tender_id`, `title`, `updated_at`)
+VALUES (\'clarification\',\'2026-02-16 21:46:14\',\'2026-02-19\',1,0,NULL,10,\'2026-02-16\',4,\'Dudas y aclaraciones\',\'2026-02-16 21:46:14\'), (\'technical_submission\',\'2026-02-16 21:46:14\',NULL,1,1,NULL,20,\'2026-02-16\',4,\'Presentación de propuestas técnicas\',\'2026-02-16 21:46:14\'), (\'technical_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,30,NULL,4,\'Evaluación técnica\',\'2026-02-16 21:46:14\'), (\'economic_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,40,NULL,4,\'Evaluación económica\',\'2026-02-16 21:46:14\'), (\'negotiation\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,50,NULL,4,\'Negociación\',\'2026-02-16 21:46:14\'), (\'award\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,60,NULL,4,\'Adjudicación\',\'2026-02-16 21:46:14\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tender_stages` (`code`, `created_at`, `end_date`, `is_enabled`, `is_required`, `metadata_json`, `sort_order`, `start_date`, `tender_id`, `title`, `updated_at`)
+VALUES (\'clarification\',\'2026-02-16 21:46:14\',\'2026-02-19\',1,0,NULL,10,\'2026-02-16\',4,\'Dudas y aclaraciones\',\'2026-02-16 21:46:14\'), (\'technical_submission\',\'2026-02-16 21:46:14\',NULL,1,1,NULL,20,\'2026-02-16\',4,\'Presentación de propuestas técnicas\',\'2026-02-16 21:46:14\'), (\'technical_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,30,NULL,4,\'Evaluación técnica\',\'2026-02-16 21:46:14\'), (\'economic_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,40,NULL,4,\'Evaluación económica\',\'2026-02-16 21:46:14\'), (\'negotiation\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,50,NULL,4,\'Negociación\',\'2026-02-16 21:46:14\'), (\'award\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,60,NULL,4,\'Adjudicación\',\'2026-02-16 21:46:14\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tender_stages` (`code`, `created_at`, `end_date`, `is_enabled`, `is_required`, `metadata_json`, `sort_order`, `start_date`, `tender_id`, `title`, `updated_at`)
+VALUES (\'clarification\',\'2026-02-16 21:46:14\',\'2026-02-19\',1,0,NULL,10,\'2026-02-16\',4,\'Dudas y aclaraciones\',\'2026-02-16 21:46:14\'), (\'technical_submission\',\'2026-02-16 21:46:14\',NULL,1,1,NULL,20,\'2026-02-16\',4,\'Presentación de propuestas técnicas\',\'2026-02-16 21:46:14\'), (\'technical_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,30,NULL,4,\'Evaluación técnica\',\'2026-02-16 21:46:14\'), (\'economic_review\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,40,NULL,4,\'Evaluación económica\',\'2026-02-16 21:46:14\'), (\'negotiation\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,50,NULL,4,\'Negociación\',\'2026-02-16 21:46:14\'), (\'award\',\'2026-02-16 21:46:14\',NULL,1,0,NULL,60,NULL,4,\'Adjudicación\',\'2026-02-16 21:46:14\')', null, false)
+ 5 SYSTEMPATH/Database/BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 SYSTEMPATH/Model.php(382): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 7 SYSTEMPATH/BaseModel.php(1006): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 8 APPPATH/Controllers/Tenders.php(733): CodeIgniter\BaseModel->insertBatch([...])
+ 9 APPPATH/Controllers/Tenders.php(278): App\Controllers\Tenders->replaceTenderStages(4, [...])
+10 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Tenders->store()
+11 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tenders))
+12 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 21:48:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:48:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-16 21:49:56 --> CSRF token verified.
+DEBUG - 2026-02-16 21:49:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-16 21:49:56 --> Skipping tender_stages persistence: table not found for tender_id 5
+DEBUG - 2026-02-16 21:49:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:51:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:51:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-16 21:54:18 --> Error connecting to the database: mysqli_sql_exception: Operation not permitted in /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'licitaciones', Object(SensitiveParameterValue), 'licitaciones', 3306, '', 0)
+#1 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#5 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(699): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Commands/Database/MigrateStatus.php(115): CodeIgniter\Database\MigrationRunner->getHistory('')
+#8 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\MigrateStatus->run(Array)
+#9 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate:status', Array)
+#10 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#11 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /opt/lampp/htdocs/proyectos/licitaciones/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Operation not permitted in /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#4 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(699): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Commands/Database/MigrateStatus.php(115): CodeIgniter\Database\MigrationRunner->getHistory('')
+#7 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\MigrateStatus->run(Array)
+#8 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate:status', Array)
+#9 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#10 /opt/lampp/htdocs/proyectos/licitaciones/code/vendor/codeigniter4/framework/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /opt/lampp/htdocs/proyectos/licitaciones/code/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-02-16 21:54:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Operation not permitted
+[Method: CLI, Route: migrate:status]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FROM `licitaciones`')
+ 3 SYSTEMPATH/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+ 4 SYSTEMPATH/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+ 5 SYSTEMPATH/Database/MigrationRunner.php(699): CodeIgniter\Database\MigrationRunner->ensureTable()
+ 6 SYSTEMPATH/Commands/Database/MigrateStatus.php(115): CodeIgniter\Database\MigrationRunner->getHistory('')
+ 7 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\MigrateStatus->run([])
+ 8 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate:status', [])
+ 9 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+10 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+11 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+DEBUG - 2026-02-16 21:55:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:55:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:58:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:58:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:58:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:58:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:59:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:59:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:59:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:59:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:59:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 21:59:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:01:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:05:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:05:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:05:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:05:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:05:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:05:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-16 22:06:20 --> CSRF token verified.
+DEBUG - 2026-02-16 22:06:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-16 22:06:43 --> CSRF token verified.
+DEBUG - 2026-02-16 22:06:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:06:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:07:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:07:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:07:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:07:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-16 22:08:17 --> CSRF token verified.
+DEBUG - 2026-02-16 22:08:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:08:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:08:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:08:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:19:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:19:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:27:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 22:27:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
